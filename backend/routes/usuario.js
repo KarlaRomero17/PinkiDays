@@ -1,5 +1,5 @@
 const express = require('express');
-const router = express.Router(); // ✅ SOLO express.Router()
+const router = express.Router();
 
 // Importa el middleware y controlador
 const authMiddleware = require('../middlewares/authMiddleware');
